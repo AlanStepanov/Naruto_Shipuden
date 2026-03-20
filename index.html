@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>Naruto Shippuden | Shinobi Chronicles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+<body>
+
+<div class="anime-bg" id="particleCanvas"></div>
+
+<div class="site-wrapper">
+  <!-- header / navbar -->
+  <div class="top-bar">
+    <div class="logo-area">
+      <span class="brand">🍥 NARUTO SHIPPUDEN</span>
+      <span class="tag">emamiwt</span>
+    </div>
+    <div class="nav-links">
+      <span class="active">Home</span>
+      <span>My list</span>
+      <span>Recently Added</span>
+      <span>Originals</span>
+      <span>Films</span>
+    </div>
+  </div>
+
+  <!-- main hero -->
+  <div class="hero">
+    <div class="hero-content">
+      <div class="badge">#1 series worldwide ★★★★★</div>
+      <h1>NARUTO SHIPPUDEN</h1>
+      <div class="rating">
+        <div class="stars">★★★★★</div>
+        <div class="world-rank">⭐ 9.2 / 10 · 全球现象级</div>
+      </div>
+      <div class="description">
+        跟随漩涡鸣人从问题少年蜕变为木叶英雄，忍界大战、友情与羁绊。由岸本齐史创作的传奇史诗，忍者世界的巅峰之战。
+      </div>
+      <div class="price">
+        Rp 33.000 <small>standard edition</small>
+      </div>
+      <div class="btn-group">
+        <button class="btn-primary" id="playBtn"><i class="fas fa-play"></i> Play Now</button>
+        <button class="btn-outline" id="addPlaylistBtn"><i class="fas fa-plus-circle"></i> Add to playlist</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <div class="hero-icon-container">
+        <div class="hero-icon">🍥⚡</div>
+        <div class="hero-title-tag">NARUTO SHIPPUDEN</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- characters row (based on image text) -->
+  <div class="characters">
+    <div class="char-title">
+      <h3><i class="fas fa-users"></i> 伝説の忍 · Legendary Shinobi</h3>
+      <span style="font-size:0.75rem;">✨ 最强羁绊</span>
+    </div>
+    <div class="char-scroll" id="characterList"></div>
+  </div>
+
+  <!-- playlist / quote block -->
+  <div class="feature-block">
+    <div class="playlist-header">
+      <i class="fas fa-head-side-vr"></i>
+      <h2>📀 アニメ名場面 · 忍の言葉</h2>
+    </div>
+    <div class="japanese-quote" id="dynamicQuote"></div>
+    <div class="quote-translate" id="quoteTranslate"></div>
+    <div style="margin-top: 1rem;">
+      <button id="refreshQuoteBtn" class="quote-refresh-btn"><i class="fas fa-sync-alt"></i> 另一句箴言</button>
+    </div>
+  </div>
+
+  <!-- netflix & extra -->
+  <div class="streaming-info">
+    <div class="netflix-badge">
+      <i class="fab fa-netflix"></i>
+      <span>Only on NETFLIX & 各大平台</span>
+    </div>
+    <button class="play-now" id="streamingBtn"><i class="fas fa-tv"></i> 立即观看 · Stream now</button>
+  </div>
+
+  <footer>
+    <p>© Masashi Kishimoto / SHIPPUDEN Project. Fan page tribute — 忍者の誇り</p>
+  </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
